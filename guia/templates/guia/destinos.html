@@ -1,0 +1,16 @@
+{% extends "guia/base.html" %}
+{% block titulo %}Destinos{% endblock %}
+{% block descripcion %}Consulta el catálogo de destinos dominicanos y filtra por costa, naturaleza o cultura.{% endblock %}
+{% block contenido %}
+<div class="rq-ancho seccion pagina-interior">
+  <div class="antetitulo"><span></span> Guía de viajes</div>
+  <h1>Destinos</h1><p class="bajada">Elige entre costa, naturaleza y cultura para armar tu recorrido.</p>
+  <nav class="filtros" aria-label="Filtrar destinos por categoría">
+    <a href="{% url 'destinos' %}" {% if not seleccion %}aria-current="true"{% endif %}>Todos</a>
+    {% for valor, nombre in categorias %}<a href="?categoria={{ valor }}" {% if seleccion == valor %}aria-current="true"{% endif %}>{{ nombre }}</a>{% endfor %}
+  </nav>
+  <div class="rejilla">{% for destino in destinos %}{% include "guia/parciales/tarjeta_destino.html" %}{% empty %}
+    <p class="vacio">Todavía no hay destinos publicados en esta selección. <a href="{% url 'destinos' %}">Ver el catálogo completo</a>.</p>
+  {% endfor %}</div>
+</div>
+{% endblock %}

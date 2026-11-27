@@ -1,0 +1,52 @@
+{% extends "guia/base.html" %}
+{% load static %}
+{% block contenido %}
+<section class="hero" aria-labelledby="portada-titulo">
+  <div id="portada" class="carousel slide carousel-fade" aria-label="Destinos en portada" aria-roledescription="carrusel">
+    <div class="carousel-inner">
+      {% for destino in portada %}
+        <div class="carousel-item {% if forloop.first %}active{% endif %}" role="group" aria-label="{{ forloop.counter }} de {{ portada|length }}">
+          {% include "guia/parciales/foto.html" with prioritaria=forloop.first %}
+          <div class="rq-ancho pie-diapositiva">
+            <a href="{{ destino.get_absolute_url }}" class="pie-lugar">
+              <img src="{% static 'guia/icons/geo-alt.svg' %}" alt="" width="19" height="19">
+              <span><strong>{{ destino.nombre }}</strong><small>{{ destino.provincia }}</small></span>
+            </a>
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+  <div class="rq-ancho hero-texto">
+    <div class="antetitulo claro"><span></span> Guía de viajes dominicana</div>
+    <h1 id="portada-titulo">La isla, por<br><em>descubrir.</em></h1>
+    <p>Playas, senderos y ciudades de la República Dominicana. Encuentra tu próximo lugar para explorar.</p>
+    <a class="boton boton-sol" href="{% url 'destinos' %}">Explorar destinos</a>
+  </div>
+  {% if portada|length > 1 %}
+  <div class="rq-ancho controles-portada">
+    <div class="controles-grupo">
+      <button type="button" data-bs-target="#portada" data-bs-slide="prev" aria-label="Destino anterior"><img src="{% static 'guia/icons/chevron-left.svg' %}" alt="" width="18" height="18"></button>
+      <span class="posicion" aria-live="polite" aria-atomic="true"><b id="numero-diapositiva">1</b> / {{ portada|length }}</span>
+      <button type="button" data-bs-target="#portada" data-bs-slide="next" aria-label="Destino siguiente"><img src="{% static 'guia/icons/chevron-right.svg' %}" alt="" width="18" height="18"></button>
+    </div>
+  </div>
+  {% endif %}
+</section>
+{% if destacados %}
+<section class="rq-ancho seccion" aria-labelledby="destinos-titulo">
+  <div class="cab-seccion">
+    <div><div class="antetitulo"><span></span> El catálogo</div><h2 id="destinos-titulo">Destinos para explorar</h2></div>
+    <a class="texto-enlace" href="{% url 'destinos' %}">Ver todos los destinos</a>
+  </div>
+  <div class="rejilla">{% for destino in destacados %}{% include "guia/parciales/tarjeta_destino.html" %}{% endfor %}</div>
+</section>
+{% endif %}
+<section class="fondo-papel"><div class="rq-ancho seccion">
+  <div class="cab-seccion">
+    <div><div class="antetitulo"><span></span> Artículos</div><h2>Cuaderno de viaje</h2></div>
+    <a class="texto-enlace" href="{% url 'articulos' %}">Ver todos los artículos</a>
+  </div>
+  {% include "guia/parciales/lista_articulos.html" %}
+</div></section>
+{% endblock %}

@@ -1,0 +1,7 @@
+from django.apps import AppConfig
+
+
+class GuiaConfig(AppConfig):
+    default_auto_field = "django.db.models.BigAutoField"
+    name = "guia"
+    verbose_name = "Guía de viajes"

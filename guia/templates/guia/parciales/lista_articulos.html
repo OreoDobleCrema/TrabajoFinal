@@ -1,0 +1,11 @@
+<div class="notas">
+  {% for nota in articulos %}
+    <article class="nota"><a href="{{ nota.get_absolute_url }}">
+      <div class="nota-datos"><time datetime="{{ nota.fecha|date:'Y-m-d' }}">{{ nota.fecha|date:"d M Y" }}</time>
+        {% if nota.destino and nota.destino.publicado %}<span>{{ nota.destino.get_categoria_display }}</span>{% endif %}
+      </div>
+      <h3>{{ nota.titulo }}</h3>
+      <p>{{ nota.resumen }}</p>
+    </a></article>
+  {% empty %}<p class="vacio">Todavía no hay artículos publicados.</p>{% endfor %}
+</div>

@@ -1,0 +1,16 @@
+{% extends "guia/base.html" %}
+{% block titulo %}{{ articulo.titulo }}{% endblock %}
+{% block descripcion %}{{ articulo.resumen }}{% endblock %}
+{% block contenido %}
+<article class="rq-ancho pagina-interior lectura">
+  <nav class="migas" aria-label="Ruta de navegación"><a href="{% url 'inicio' %}">Inicio</a> / <a href="{% url 'articulos' %}">Artículos</a></nav>
+  <div class="col-texto"><div class="antetitulo"><span></span> Cuaderno de viaje</div>
+    <h1>{{ articulo.titulo }}</h1><p class="bajada">{{ articulo.resumen }}</p>
+    <p class="firma">Equipo de Rumbo Quisqueya · <time datetime="{{ articulo.fecha|date:'Y-m-d' }}">{{ articulo.fecha|date:"j \d\e F \d\e Y" }}</time></p>
+  </div>
+  {% if articulo.destino and articulo.destino.publicado %}<figure class="panorama">{% include "guia/parciales/foto.html" with destino=articulo.destino prioritaria=True %}</figure>{% endif %}
+  <div class="col-texto prosa">{{ articulo.cuerpo|linebreaks }}
+    {% if articulo.destino and articulo.destino.publicado %}<p><a class="texto-enlace" href="{{ articulo.destino.get_absolute_url }}">Ver la ficha de {{ articulo.destino.nombre }}</a></p>{% endif %}
+  </div>
+</article>
+{% endblock %}

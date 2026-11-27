@@ -1,0 +1,75 @@
+{
+  "destinos": [
+    {
+      "slug": "playa-rincon", "nombre": "Playa Rincón", "provincia": "Samaná", "categoria": "costa",
+      "imagen": "rincon", "portada": true, "orden": 1,
+      "texto_foto": "Arena clara y agua turquesa frente a una costa verde en Playa Rincón.",
+      "resumen": "Un paseo junto al agua en la península de Samaná, con tiempo para detenerse bajo los cocoteros.",
+      "descripcion": "Desde Las Galeras, el paisaje se abre hacia la bahía de Rincón. Puedes recorrer la orilla a pie. El color del agua cambia con la luz y las montañas acompañan el horizonte.\n\nPuedes dedicar la mañana a un tramo de playa y dejar el almuerzo para uno de los comedores de la zona. Pregunta por el pescado del día y por el regreso antes de alejarte del punto de llegada.",
+      "plan": "Elige con tu grupo un punto de encuentro en la playa.\nCamina por un tramo de la bahía y observa cómo cambia la costa.\nPregunta en un comedor por el plato del día antes de regresar.",
+      "fuente": "https://es.godominicanrepublic.com/que-hacer/playa-rincon"
+    },
+    {
+      "slug": "salto-de-jimenoa", "nombre": "Salto de Jimenoa", "provincia": "Jarabacoa, La Vega", "categoria": "naturaleza",
+      "imagen": "salto", "portada": false, "orden": 2,
+      "texto_foto": "El agua del salto de Jimenoa cae entre paredes de roca cubiertas de vegetación.",
+      "resumen": "Un recorrido entre el verde de Jarabacoa y el sonido del río Jimenoa.",
+      "descripcion": "El río Jimenoa baja por la Cordillera Central y forma saltos entre paredes de roca. El agua, los árboles y la sombra cambian la experiencia a cada paso.\n\nAl planear la salida, distingue los accesos de Jimenoa I y Jimenoa II. Elige el recorrido que encaje con tu grupo y confirma en el lugar qué tramo se puede visitar ese día.",
+      "plan": "Acuerda cuál de los dos saltos visitará el grupo.\nConfirma el acceso y el estado del sendero con el personal local.\nReserva un rato para observar el río desde el mirador habilitado.",
+      "fuente": "https://visitrepublicadominicana.com/atracciones/salto-de-jimenoa?lang=es"
+    },
+    {
+      "slug": "ciudad-colonial", "nombre": "Ciudad Colonial", "provincia": "Santo Domingo", "categoria": "cultura",
+      "imagen": "colonial", "portada": true, "orden": 3,
+      "texto_foto": "Fachada de piedra con banderas en la calle Las Damas de Santo Domingo.",
+      "resumen": "Calles de piedra, plazas y fachadas que cuentan distintas épocas de Santo Domingo.",
+      "descripcion": "A orillas del Ozama, la Ciudad Colonial conserva calles trazadas en cuadrícula y edificios que ayudan a leer la historia de la capital. La UNESCO la incluyó en su Lista del Patrimonio Mundial.\n\nLa calle Las Damas sirve como hilo para una primera caminata. Alterna la vista de las fachadas con las placas informativas y termina el paseo en una plaza para comparar tus hallazgos.",
+      "plan": "Ubica la calle Las Damas y una plaza cercana en tu mapa.\nEscoge una fachada y busca en sus detalles una pista sobre su uso.\nAnota el nombre de un edificio que quieras conocer por dentro.",
+      "fuente": "https://whc.unesco.org/es/list/526/"
+    },
+    {
+      "slug": "bahia-de-las-aguilas", "nombre": "Bahía de las Águilas", "provincia": "Pedernales", "categoria": "costa",
+      "imagen": "agua", "portada": false, "orden": 4,
+      "texto_foto": "Una franja de arena clara bordea el agua poco profunda de Bahía de las Águilas.",
+      "resumen": "Una bahía abierta al Caribe en el paisaje seco del Parque Nacional Jaragua.",
+      "descripcion": "En el suroeste del país, la vegetación seca llega casi hasta la franja de arena. Bahía de las Águilas forma parte del Parque Nacional Jaragua y ofrece una perspectiva distinta de la costa dominicana.\n\nOrganiza la llegada y el regreso con antelación. La playa carece de servicios comerciales, así que conviene llevar lo que necesitarás durante la visita y recoger todo al volver.",
+      "plan": "Confirma el acceso y el transporte de regreso.\nPrepara agua, algo de comer y una bolsa para tus residuos.\nObserva la transición entre la vegetación seca, la arena y el mar.",
+      "fuente": "https://ambiente.gob.do/parque-nacional-jaragua/"
+    },
+    {
+      "slug": "dunas-de-bani", "nombre": "Dunas de Baní", "provincia": "Peravia", "categoria": "naturaleza",
+      "imagen": "dunas", "portada": true, "orden": 5,
+      "texto_foto": "Huellas cruzan las ondulaciones de arena en las Dunas de Baní.",
+      "resumen": "Relieves de arena y vegetación de clima seco en la península de Las Calderas.",
+      "descripcion": "Las dunas se levantan en la península de Las Calderas, en Peravia. El viento dibuja surcos que se ven de cerca, mientras las lomas de arena forman líneas más amplias en el horizonte.\n\nSigue el recorrido indicado al entrar. Para fotografiar el paisaje, prueba un encuadre bajo de las huellas del viento y otro abierto que incluya la vegetación.",
+      "plan": "Consulta el recorrido disponible en la entrada.\nBusca las marcas que ha dejado el viento en la arena.\nCompara una fotografía de detalle con una vista amplia del paisaje.",
+      "fuente": "https://es.godominicanrepublic.com/que-hacer/dunas-de-bani"
+    },
+    {
+      "slug": "altos-de-chavon", "nombre": "Altos de Chavón", "provincia": "La Romana", "categoria": "cultura",
+      "imagen": "chavon", "portada": false, "orden": 6,
+      "texto_foto": "Edificios de piedra, escaleras y vegetación en una calle de Altos de Chavón.",
+      "resumen": "Un paseo entre talleres, piedra y vistas hacia el río Chavón.",
+      "descripcion": "Altos de Chavón es un conjunto cultural contemporáneo inspirado en pueblos mediterráneos. Sus plazas empedradas, galerías y anfiteatro se asoman sobre el río Chavón.\n\nAntes de salir hacia La Romana, consulta con Casa de Campo las condiciones de acceso. Una vez organizada la visita, dedica tiempo tanto a los talleres como a los espacios abiertos.",
+      "plan": "Confirma con Casa de Campo las condiciones de visita.\nLocaliza el anfiteatro y observa cómo está construido.\nDeja tiempo para un taller o una galería incluidos en tu visita.",
+      "fuente": "https://www.casadecampo.com.do/es/experiences/altos-de-chavon/"
+    }
+  ],
+  "articulos": [
+    {
+      "slug": "caminar-la-ciudad-colonial", "titulo": "Una mañana a pie por la Ciudad Colonial", "destino": "ciudad-colonial",
+      "fecha": "2026-11-27", "resumen": "Una propuesta para leer las calles de Santo Domingo a través de tres detalles que suelen pasar desapercibidos.",
+      "cuerpo": "Empieza en la calle Las Damas con un ejercicio. Elige una puerta, un balcón y una placa. Mira primero su forma y después busca su contexto. Una puerta ancha puede sugerir otro uso del edificio. Una placa te permite contrastar esa primera impresión con una fecha o un nombre.\n\nEn la siguiente esquina, mira el trazado de la calle. La cuadrícula de la Ciudad Colonial es parte de lo que reconoce la UNESCO. Reconocerla bajo tus pies vuelve más concreta una idea que en un mapa puede parecer abstracta.\n\nTermina el recorrido en una plaza. Cada integrante puede compartir una fotografía y explicar qué detalle le llamó la atención. Las distintas miradas convierten una misma caminata en varias historias."
+    },
+    {
+      "slug": "dos-formas-de-mirar-las-dunas", "titulo": "Dos formas de mirar las dunas", "destino": "dunas-de-bani",
+      "fecha": "2026-11-27", "resumen": "Un pequeño ejercicio de fotografía para descubrir la escala y las texturas del paisaje de Baní.",
+      "cuerpo": "Desde el recorrido habilitado, escoge un punto en el que veas arena cerca y una duna al fondo. Para la primera foto, encuadra solo el relieve que tienes a tus pies. Observa cómo una pequeña sombra hace visible el dibujo del viento.\n\nPara la segunda imagen, levanta la cámara e incluye vegetación o el borde de una duna. Esa referencia cambia la escala de toda la escena. Puedes hacer ambas fotografías con un teléfono y desde el mismo sitio.\n\nAl volver, coloca las dos imágenes juntas. Añade una frase sobre lo que aprendiste de cada encuadre. El resultado funciona como una página de cuaderno de campo y como un recuerdo propio de la visita a Las Calderas."
+    },
+    {
+      "slug": "preparar-un-dia-en-bahia", "titulo": "Qué llevar a Bahía de las Águilas", "destino": "bahia-de-las-aguilas",
+      "fecha": "2026-11-27", "resumen": "Cómo organizar el transporte, la mochila y el regreso para un día en el Parque Nacional Jaragua.",
+      "cuerpo": "El primer acuerdo del grupo puede hacerse antes de preparar la mochila. Definan el punto de salida, la forma de acceso y la hora de retorno. Guarden esos datos donde puedan consultarlos durante el recorrido.\n\nLa bahía pertenece al Parque Nacional Jaragua. En la playa no hay comercios, así que distribuyan el agua y la comida antes de partir. Una bolsa reutilizable para los residuos y una funda que proteja el teléfono del agua ocupan poco espacio.\n\nAl llegar, observen el contraste entre el matorral seco y el mar. Es una oportunidad para hablar del paisaje que protege el parque. Antes del regreso, revisen el lugar en el que se instalaron y comprueben que cada integrante lleva sus pertenencias."
+    }
+  ]
+}

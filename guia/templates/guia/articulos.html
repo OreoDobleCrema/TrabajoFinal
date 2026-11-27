@@ -1,0 +1,8 @@
+{% extends "guia/base.html" %}
+{% block titulo %}Artículos y cuaderno de viaje{% endblock %}
+{% block descripcion %}Lee ideas de recorridos, fotografía de paisajes y preparativos de viaje en República Dominicana.{% endblock %}
+{% block contenido %}<div class="rq-ancho seccion pagina-interior">
+  <div class="antetitulo"><span></span> Artículos</div><h1>Cuaderno de viaje</h1>
+  <p class="bajada">Ideas para organizar una salida y mirar el paisaje con otros ojos.</p>
+  {% include "guia/parciales/lista_articulos.html" %}
+</div>{% endblock %}

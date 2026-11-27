@@ -1,0 +1,14 @@
+{% load static %}
+<article class="ficha">
+  <a class="ficha-enlace" href="{{ destino.get_absolute_url }}">
+    <div class="ficha-foto">
+      <img class="img-fluid" src="{% if destino.foto_propia %}{{ destino.foto_url }}{% else %}{% static 'guia/img/' %}{{ destino.imagen }}-680.webp{% endif %}" alt="{{ destino.texto_foto }}" loading="lazy" width="680" height="430">
+      <span class="etiqueta etiqueta-{{ destino.categoria }}">{{ destino.get_categoria_display }}</span>
+    </div>
+    <div class="ficha-cuerpo">
+      <span class="ubicacion"><img src="{% static 'guia/icons/geo-alt.svg' %}" alt="" width="15" height="15">{{ destino.provincia }}</span>
+      <h3>{{ destino.nombre }}</h3>
+      <p>{{ destino.resumen }}</p>
+    </div>
+  </a>
+</article>
