@@ -1,6 +1,0 @@
-{% for campo in form %}
-  <div class="campo">
-    {{ campo.label_tag }}{{ campo }}
-    {% for error in campo.errors %}<p class="campo-error">{{ error }}</p>{% endfor %}
-  </div>
-{% endfor %}

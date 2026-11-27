@@ -1,5 +1,0 @@
-{% load static %}
-<picture>
-  {% if not destino.foto_propia %}<source media="(max-width: 700px)" srcset="{% static 'guia/img/' %}{{ destino.imagen }}-680.webp">{% endif %}
-  <img class="img-fluid" src="{{ destino.foto_url }}" alt="{{ destino.texto_foto }}" {% if prioritaria %}fetchpriority="high"{% else %}loading="lazy"{% endif %}>
-</picture>

@@ -1,0 +1,88 @@
+{% extends "base.html" %}
+{% load static %}
+{% block titulo %}Artículos{% endblock %}
+{% block descripcion %}Lee guías y artículos introductorios sobre los personajes, las islas y las aventuras de One Piece.{% endblock %}
+{% block contenido %}
+<main id="contenido">
+      <header class="page-heading">
+        <div class="container">
+          <p class="eyebrow">LA BITÁCORA</p>
+          <h1>Historias para explorar.</h1>
+          <p class="lead mb-0">
+            Guías y artículos para disfrutar del viaje, sin revelar los grandes
+            desenlaces.
+          </p>
+        </div>
+      </header>
+      <section class="section">
+        <div class="container">
+          <div
+            id="filtros"
+            class="d-flex flex-wrap gap-2 mb-4"
+            role="group"
+            aria-label="Filtrar artículos"
+          >
+            <button
+              class="btn filter-btn active"
+              data-filter="todos"
+              aria-pressed="true"
+            >
+              Todos
+            </button>
+            <button
+              class="btn filter-btn"
+              data-filter="guia"
+              aria-pressed="false"
+            >
+              Guías
+            </button>
+            <button
+              class="btn filter-btn"
+              data-filter="personajes"
+              aria-pressed="false"
+            >
+              Personajes
+            </button>
+            <button
+              class="btn filter-btn"
+              data-filter="mundo"
+              aria-pressed="false"
+            >
+              El mundo
+            </button>
+          </div>
+          <p
+            id="articulosEstado"
+            class="visually-hidden"
+            aria-live="polite"
+          ></p>
+          <div class="row g-4">
+            {% for articulo in articulos %}
+            <div class="col-md-4 article-item" data-category="{{ articulo.categoria }}">
+              <article class="story-card">
+                <img class="img-fluid" src="{% static articulo.imagen %}" alt="{{ articulo.get_imagen_display }}" loading="lazy">
+                <div class="p-4">
+                  <p class="eyebrow">{{ articulo.get_categoria_display }}</p>
+                  <h2 class="h3"><a href="#articulo-{{ articulo.pk }}">{{ articulo.titulo }}</a></h2>
+                  <p>{{ articulo.resumen }}</p>
+                  <a class="text-button" href="#articulo-{{ articulo.pk }}">Leer artículo →</a>
+                </div>
+              </article>
+            </div>
+            {% empty %}<p>La bitácora aún no tiene artículos publicados.</p>{% endfor %}
+          </div>
+          <div class="reading-column">
+            {% for articulo in articulos %}
+            <article id="articulo-{{ articulo.pk }}" class="reading-article">
+              <p class="eyebrow">{{ articulo.get_categoria_display }} · Lectura breve</p>
+              <h2>{{ articulo.titulo }}</h2>
+              <p class="lead">{{ articulo.resumen }}</p>
+              {{ articulo.cuerpo|linebreaks }}
+              <a href="#filtros" class="text-button">Volver a los artículos ↑</a>
+            </article>
+            {% endfor %}
+          </div>
+        </div>
+      </section>
+    </main>
+{% endblock %}

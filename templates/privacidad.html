@@ -1,0 +1,98 @@
+{% extends "base.html" %}
+{% load static %}
+{% block titulo %}Políticas de privacidad{% endblock %}
+{% block descripcion %}Consulta cómo se usa el almacenamiento local, los formularios y los servicios externos en este sitio académico.{% endblock %}
+{% block contenido %}
+<main id="contenido">
+      <header class="page-heading">
+        <div class="container">
+          <p class="eyebrow">INFORMACIÓN DEL SITIO</p>
+          <h1>Políticas de privacidad.</h1>
+          <p class="lead mb-0">
+            Información clara sobre el funcionamiento de este proyecto
+            académico.
+          </p>
+        </div>
+      </header>
+      <section class="section">
+        <div class="container reading-column privacy-copy">
+          <p class="small muted">
+            Última actualización: 27 de noviembre de 2026.
+          </p>
+          <h2>1. Responsable y finalidad</h2>
+          <p>
+            Rumbo al Grand Line es un proyecto académico sobre One Piece
+            elaborado por Oriol José. Para consultas sobre este sitio, escribe a
+            <a href="mailto:orioljose10@gmail.com">orioljose10@gmail.com</a>.
+          </p>
+          <h2>2. Formulario y correo electrónico</h2>
+          <p>
+            Django recibe tu nombre, correo, asunto y mensaje para contactar con el equipo. En la demostración el correo se guarda en un archivo local. Con SMTP configurado, se entrega al servidor de correo. Django utiliza cookies para proteger los formularios y mantener la sesión del personal autorizado.
+          </p>
+          <h2>3. Preferencia de apariencia</h2>
+          <p>
+            El sitio utiliza localStorage para recordar tu elección de modo
+            claro u oscuro en este navegador. Puedes eliminar esa preferencia
+            con el botón siguiente o desde la configuración del navegador. El
+            quiz y los filtros funcionan en la página y no guardan tus
+            respuestas.
+          </p>
+          <button
+            id="borrarPreferencia"
+            class="btn btn-outline-secondary"
+            type="button"
+          >
+            Borrar mi preferencia de tema
+          </button>
+          <div id="privacidadAlerta" class="mt-3" aria-live="polite"></div>
+          <h2>4. Servicios externos</h2>
+          <p>
+            Google Fonts proporciona las tipografías. La página de enlaces
+            integra un video de YouTube y un mapa de Google Maps. Al cargar
+            estos recursos, sus proveedores pueden recibir información técnica,
+            como tu dirección IP, y aplicar sus propias políticas y tecnologías
+            de almacenamiento. El sitio utiliza el dominio youtube-nocookie.com
+            para el video.
+          </p>
+          <ul>
+            <li>
+              <a
+                href="https://policies.google.com/privacy?hl=es"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Política de privacidad de Google</a
+              >
+            </li>
+            <li>
+              <a
+                href="https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Privacidad de GitHub Pages</a
+              >
+            </li>
+          </ul>
+          <h2>5. Analítica y publicidad</h2>
+          <p>
+            Este proyecto no incluye herramientas propias de analítica,
+            publicidad. El proveedor de alojamiento puede
+            registrar información técnica de las visitas según sus políticas.
+          </p>
+          <h2>6. Derechos y contenido</h2>
+          <p>
+            One Piece y sus personajes pertenecen a sus respectivos titulares.
+            Las ilustraciones se usan en este proyecto académico de fans con
+            atribución a Toei Animation. El logo del sombrero del sitio es una
+            ilustración sencilla creada para la práctica. El sitio no representa
+            a los titulares de la obra.
+          </p>
+          <h2>7. Cambios y consultas</h2>
+          <p>
+            Si cambian las funciones del sitio, esta página debe actualizarse.
+            Puedes plantear consultas mediante la
+            <a href="{% url 'contacto' %}">página de contacto</a>.
+          </p>
+        </div>
+      </section>
+    </main>
+{% endblock %}

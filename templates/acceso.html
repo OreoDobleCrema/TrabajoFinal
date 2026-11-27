@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% load static %}
+{% block titulo %}Acceso del equipo{% endblock %}
+{% block descripcion %}Inicio de sesión para administrar los artículos de la bitácora.{% endblock %}
+{% block contenido %}
+<main id="contenido" class="container section">
+  <div class="reading-column">
+    <h1>Acceso del equipo</h1>
+    <p>Inicia sesión para publicar y editar los artículos de la bitácora.</p>
+    <form class="formulario" method="post">{% csrf_token %}
+      {{ form.as_p }}
+      <input type="hidden" name="next" value="{{ next }}">
+      <button type="submit" class="btn btn-adventure">Entrar</button>
+    </form>
+  </div>
+</main>
+{% endblock %}

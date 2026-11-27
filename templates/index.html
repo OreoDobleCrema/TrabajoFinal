@@ -1,0 +1,571 @@
+{% extends "base.html" %}
+{% load static %}
+{% block titulo %}Inicio{% endblock %}
+{% block descripcion %}Explora el mundo de One Piece: conoce a los Sombrero de Paja, descubre sus aventuras y pon a prueba tus conocimientos.{% endblock %}
+{% block contenido %}
+<main id="contenido">
+      <section class="hero">
+        <div class="container">
+          <div class="row align-items-center gy-5">
+            <div class="col-lg-6">
+              <p class="eyebrow">BITÁCORA DE UN FAN · ONE PIECE</p>
+              <h1>
+                LOS SUEÑOS<br />NO TIENEN<br />
+                <span>FRONTERAS.</span>
+              </h1>
+              <p class="hero-copy">
+                Un sombrero de paja, una gran promesa y todo un océano por
+                descubrir. Bienvenido a bordo.
+              </p>
+              <div class="d-flex flex-wrap gap-3">
+                <a href="#tripulacion" class="btn btn-adventure"
+                  >Conoce a la tripulación
+                  <i class="bi bi-arrow-right" aria-hidden="true"> </i>
+                </a>
+                <a href="{% url 'articulos' %}" class="btn btn-hero-outline"
+                  >Explorar historias</a
+                >
+              </div>
+              <p class="hero-footnote">
+                <i class="bi bi-compass" aria-hidden="true"> </i> Amistad,
+                libertad y aventura en cada isla.
+              </p>
+            </div>
+            <div class="col-lg-6">
+              <div class="hero-picture">
+                <div class="photo-label">THE STRAW HAT CREW</div>
+                <img
+                  src="{% static 'img/tripulacion.jpg' %}"
+                  class="img-fluid"
+                  width="540"
+                  height="432"
+                  fetchpriority="high"
+                  alt="Luffy y los Piratas de Sombrero de Paja reunidos"
+                />
+                <div class="photo-caption">
+                  <span>DESTINO</span>
+                  <strong>El próximo gran sueño.</strong>
+                  <i class="bi bi-compass" aria-hidden="true"> </i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <div class="strip">
+        <div class="container d-flex flex-wrap justify-content-between gap-3">
+          <span>
+            <i class="bi bi-flag" aria-hidden="true"> </i> Una tripulación</span
+          >
+          <span>
+            <i class="bi bi-water" aria-hidden="true"> </i> Mil aventuras</span
+          >
+          <span>
+            <i class="bi bi-sun" aria-hidden="true"> </i> Sueños sin
+            límites</span
+          >
+        </div>
+      </div>
+      <section class="section">
+        <div class="container">
+          <div class="row gy-4 align-items-center">
+            <div class="col-lg-5">
+              <p class="eyebrow">01 / EL PUNTO DE PARTIDA</p>
+              <h2>¿De qué trata<br />One Piece?</h2>
+            </div>
+            <div class="col-lg-7">
+              <p class="lead">
+                One Piece es una historia de aventuras creada por Eiichiro Oda.
+                Monkey D. Luffy y sus compañeros navegan en busca del tesoro
+                conocido como One Piece.
+              </p>
+              <p>
+                En el camino descubren islas extraordinarias, enfrentan desafíos
+                y defienden sus sueños. Cada integrante aporta una habilidad
+                distinta; juntos forman los Piratas de Sombrero de Paja.
+              </p>
+              <a
+                href="https://one-piece.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-button"
+                >Conoce la obra en su sitio oficial
+                <i class="bi bi-arrow-up-right" aria-hidden="true"> </i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="section soft">
+        <div class="container">
+          <div class="section-title">
+            <div>
+              <p class="eyebrow">02 / EL MAPA DE LA AVENTURA</p>
+              <h2>Una isla. Otra historia.</h2>
+            </div>
+            <span class="small">Desliza con las flechas</span>
+          </div>
+          <div
+            id="aventuras"
+            class="carousel slide"
+            aria-label="Carrusel de aventuras"
+          >
+            <div class="carousel-indicators">
+              <button
+                type="button"
+                data-bs-target="#aventuras"
+                data-bs-slide-to="0"
+                class="active"
+                aria-current="true"
+                aria-label="Aventura 1"
+              ></button>
+              <button
+                type="button"
+                data-bs-target="#aventuras"
+                data-bs-slide-to="1"
+                aria-label="Aventura 2"
+              ></button>
+              <button
+                type="button"
+                data-bs-target="#aventuras"
+                data-bs-slide-to="2"
+                aria-label="Aventura 3"
+              ></button>
+            </div>
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <div class="adventure-slide">
+                  <img
+                    src="{% static 'img/east-blue.jpg' %}"
+                    class="img-fluid"
+                    width="140"
+                    height="93"
+                    loading="lazy"
+                    alt="Ilustración oficial de Episode of East Blue"
+                  />
+                  <div class="slide-copy">
+                    <p class="eyebrow">BITÁCORA / 01</p>
+                    <h3>East Blue</h3>
+                    <p>
+                      El comienzo de un viaje y los primeros compañeros. El
+                      lugar perfecto para conocer el espíritu de la historia.
+                    </p>
+                    <a href="{% url 'articulos' %}" class="btn btn-adventure"
+                      >Leer artículos
+                      <i class="bi bi-arrow-right" aria-hidden="true"> </i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <div class="adventure-slide">
+                  <img
+                    src="{% static 'img/skypiea.jpg' %}"
+                    class="img-fluid"
+                    width="140"
+                    height="93"
+                    loading="lazy"
+                    alt="Ilustración oficial de Episode of Skypiea"
+                  />
+                  <div class="slide-copy">
+                    <p class="eyebrow">BITÁCORA / 02</p>
+                    <h3>Skypiea</h3>
+                    <p>
+                      Una aventura en las alturas que invita a creer en lo
+                      imposible y a mirar más allá del horizonte.
+                    </p>
+                    <a href="{% url 'articulos' %}" class="btn btn-adventure"
+                      >Leer artículos
+                      <i class="bi bi-arrow-right" aria-hidden="true"> </i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="carousel-item">
+                <div class="adventure-slide">
+                  <img
+                    src="{% static 'img/tripulacion.jpg' %}"
+                    class="img-fluid"
+                    width="540"
+                    height="432"
+                    loading="lazy"
+                    alt="La tripulación de Sombrero de Paja"
+                  />
+                  <div class="slide-copy">
+                    <p class="eyebrow">BITÁCORA / 03</p>
+                    <h3>La fuerza de una tripulación</h3>
+                    <p>
+                      El verdadero valor de esta aventura está en los amigos que
+                      comparten el viaje. Sigue conociendo su mundo.
+                    </p>
+                    <a href="{% url 'articulos' %}" class="btn btn-adventure"
+                      >Leer artículos
+                      <i class="bi bi-arrow-right" aria-hidden="true"> </i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <button
+              class="carousel-control-prev"
+              type="button"
+              data-bs-target="#aventuras"
+              data-bs-slide="prev"
+            >
+              <span class="carousel-control-prev-icon" aria-hidden="true">
+              </span>
+              <span class="visually-hidden">Anterior</span>
+            </button>
+            <button
+              class="carousel-control-next"
+              type="button"
+              data-bs-target="#aventuras"
+              data-bs-slide="next"
+            >
+              <span class="carousel-control-next-icon" aria-hidden="true">
+              </span>
+              <span class="visually-hidden">Siguiente</span>
+            </button>
+          </div>
+        </div>
+      </section>
+      <section id="tripulacion" class="section">
+        <div class="container">
+          <div class="section-title">
+            <div>
+              <p class="eyebrow">03 / NAKAMA</p>
+              <h2>Cada sueño cuenta.</h2>
+            </div>
+            <div class="search-wrap">
+              <label for="buscar" class="visually-hidden"
+                >Buscar personaje o rol</label
+              >
+              <i class="bi bi-search" aria-hidden="true"> </i>
+              <input
+                class="form-control"
+                id="buscar"
+                type="search"
+                placeholder="Busca un personaje o rol…"
+              />
+            </div>
+          </div>
+          <p class="muted">
+            Conoce a los diez compañeros que dan vida al viaje.
+          </p>
+          <div class="row g-4" id="personajes">
+            <div class="col-sm-6 col-lg-4 crew-item" data-name="luffy capitán">
+              <article class="crew-card">
+                <span class="crew-number">01</span>
+                <i class="bi bi-sun crew-icon" aria-hidden="true"> </i>
+                <p class="eyebrow mb-1">Capitán</p>
+                <h3>Luffy</h3>
+                <p>Sueña con convertirse en el Rey de los Piratas.</p>
+                <button
+                  class="text-button detalle"
+                  type="button"
+                  data-name="Luffy"
+                  data-role="Capitán"
+                  data-description="Sueña con convertirse en el Rey de los Piratas."
+                >
+                  Ver ficha
+                  <i class="bi bi-arrow-up-right" aria-hidden="true"> </i>
+                </button>
+              </article>
+            </div>
+            <div
+              class="col-sm-6 col-lg-4 crew-item"
+              data-name="zoro espadachín"
+            >
+              <article class="crew-card">
+                <span class="crew-number">02</span>
+                <i class="bi bi-lightning crew-icon" aria-hidden="true"> </i>
+                <p class="eyebrow mb-1">Espadachín</p>
+                <h3>Zoro</h3>
+                <p>Su meta es convertirse en el mejor espadachín del mundo.</p>
+                <button
+                  class="text-button detalle"
+                  type="button"
+                  data-name="Zoro"
+                  data-role="Espadachín"
+                  data-description="Su meta es convertirse en el mejor espadachín del mundo."
+                >
+                  Ver ficha
+                  <i class="bi bi-arrow-up-right" aria-hidden="true"> </i>
+                </button>
+              </article>
+            </div>
+            <div class="col-sm-6 col-lg-4 crew-item" data-name="nami navegante">
+              <article class="crew-card">
+                <span class="crew-number">03</span>
+                <i class="bi bi-compass crew-icon" aria-hidden="true"> </i>
+                <p class="eyebrow mb-1">Navegante</p>
+                <h3>Nami</h3>
+                <p>Quiere dibujar un mapa de todo el mundo.</p>
+                <button
+                  class="text-button detalle"
+                  type="button"
+                  data-name="Nami"
+                  data-role="Navegante"
+                  data-description="Quiere dibujar un mapa de todo el mundo."
+                >
+                  Ver ficha
+                  <i class="bi bi-arrow-up-right" aria-hidden="true"> </i>
+                </button>
+              </article>
+            </div>
+            <div class="col-sm-6 col-lg-4 crew-item" data-name="usopp tirador">
+              <article class="crew-card">
+                <span class="crew-number">04</span>
+                <i class="bi bi-bullseye crew-icon" aria-hidden="true"> </i>
+                <p class="eyebrow mb-1">Tirador</p>
+                <h3>Usopp</h3>
+                <p>Aspira a ser un valiente guerrero del mar.</p>
+                <button
+                  class="text-button detalle"
+                  type="button"
+                  data-name="Usopp"
+                  data-role="Tirador"
+                  data-description="Aspira a ser un valiente guerrero del mar."
+                >
+                  Ver ficha
+                  <i class="bi bi-arrow-up-right" aria-hidden="true"> </i>
+                </button>
+              </article>
+            </div>
+            <div class="col-sm-6 col-lg-4 crew-item" data-name="sanji cocinero">
+              <article class="crew-card">
+                <span class="crew-number">05</span>
+                <i class="bi bi-fire crew-icon" aria-hidden="true"> </i>
+                <p class="eyebrow mb-1">Cocinero</p>
+                <h3>Sanji</h3>
+                <p>Busca el legendario mar llamado All Blue.</p>
+                <button
+                  class="text-button detalle"
+                  type="button"
+                  data-name="Sanji"
+                  data-role="Cocinero"
+                  data-description="Busca el legendario mar llamado All Blue."
+                >
+                  Ver ficha
+                  <i class="bi bi-arrow-up-right" aria-hidden="true"> </i>
+                </button>
+              </article>
+            </div>
+            <div class="col-sm-6 col-lg-4 crew-item" data-name="chopper médico">
+              <article class="crew-card">
+                <span class="crew-number">06</span>
+                <i class="bi bi-heart-pulse crew-icon" aria-hidden="true"> </i>
+                <p class="eyebrow mb-1">Médico</p>
+                <h3>Chopper</h3>
+                <p>Quiere curar cualquier enfermedad.</p>
+                <button
+                  class="text-button detalle"
+                  type="button"
+                  data-name="Chopper"
+                  data-role="Médico"
+                  data-description="Quiere curar cualquier enfermedad."
+                >
+                  Ver ficha
+                  <i class="bi bi-arrow-up-right" aria-hidden="true"> </i>
+                </button>
+              </article>
+            </div>
+            <div
+              class="col-sm-6 col-lg-4 crew-item"
+              data-name="robin arqueóloga"
+            >
+              <article class="crew-card">
+                <span class="crew-number">07</span>
+                <i class="bi bi-book crew-icon" aria-hidden="true"> </i>
+                <p class="eyebrow mb-1">Arqueóloga</p>
+                <h3>Robin</h3>
+                <p>Busca comprender la verdadera historia del mundo.</p>
+                <button
+                  class="text-button detalle"
+                  type="button"
+                  data-name="Robin"
+                  data-role="Arqueóloga"
+                  data-description="Busca comprender la verdadera historia del mundo."
+                >
+                  Ver ficha
+                  <i class="bi bi-arrow-up-right" aria-hidden="true"> </i>
+                </button>
+              </article>
+            </div>
+            <div
+              class="col-sm-6 col-lg-4 crew-item"
+              data-name="franky carpintero"
+            >
+              <article class="crew-card">
+                <span class="crew-number">08</span>
+                <i class="bi bi-tools crew-icon" aria-hidden="true"> </i>
+                <p class="eyebrow mb-1">Carpintero</p>
+                <h3>Franky</h3>
+                <p>Construye y cuida el barco que llevará a sus amigos.</p>
+                <button
+                  class="text-button detalle"
+                  type="button"
+                  data-name="Franky"
+                  data-role="Carpintero"
+                  data-description="Construye y cuida el barco que llevará a sus amigos."
+                >
+                  Ver ficha
+                  <i class="bi bi-arrow-up-right" aria-hidden="true"> </i>
+                </button>
+              </article>
+            </div>
+            <div class="col-sm-6 col-lg-4 crew-item" data-name="brook músico">
+              <article class="crew-card">
+                <span class="crew-number">09</span>
+                <i class="bi bi-music-note-beamed crew-icon" aria-hidden="true">
+                </i>
+                <p class="eyebrow mb-1">Músico</p>
+                <h3>Brook</h3>
+                <p>Acompaña el viaje con música y una promesa pendiente.</p>
+                <button
+                  class="text-button detalle"
+                  type="button"
+                  data-name="Brook"
+                  data-role="Músico"
+                  data-description="Acompaña el viaje con música y una promesa pendiente."
+                >
+                  Ver ficha
+                  <i class="bi bi-arrow-up-right" aria-hidden="true"> </i>
+                </button>
+              </article>
+            </div>
+            <div class="col-sm-6 col-lg-4 crew-item" data-name="jinbe timonel">
+              <article class="crew-card">
+                <span class="crew-number">10</span>
+                <i class="bi bi-water crew-icon" aria-hidden="true"> </i>
+                <p class="eyebrow mb-1">Timonel</p>
+                <h3>Jinbe</h3>
+                <p>Aporta experiencia y firmeza al navegar.</p>
+                <button
+                  class="text-button detalle"
+                  type="button"
+                  data-name="Jinbe"
+                  data-role="Timonel"
+                  data-description="Aporta experiencia y firmeza al navegar."
+                >
+                  Ver ficha
+                  <i class="bi bi-arrow-up-right" aria-hidden="true"> </i>
+                </button>
+              </article>
+            </div>
+          </div>
+          <p
+            id="sinResultados"
+            class="alert alert-info mt-3"
+            role="status"
+            hidden
+          >
+            No se encontraron personajes. Prueba con otro nombre o rol.
+          </p>
+        </div>
+      </section>
+      <section class="section soft">
+        <div class="container">
+          <div class="row gy-5 gx-4">
+            <div class="col-lg-6">
+              <p class="eyebrow">04 / ANTES DE ZARPAR</p>
+              <h2>Tu primera ruta.</h2>
+              <p>Una forma sencilla de comenzar a explorar este universo:</p>
+              <ol class="route-list">
+                <li>Conoce a Luffy y el inicio de la historia en East Blue.</li>
+                <li>Descubre a sus compañeros y los sueños que los unen.</li>
+                <li>Continúa el recorrido de la obra en su orden original.</li>
+              </ol>
+              <h3 class="h4 mt-4">Lo que encontrarás a bordo</h3>
+              <ul class="values-list">
+                <li>Amistad y trabajo en equipo.</li>
+                <li>Islas y culturas imaginarias.</li>
+                <li>Humor, misterio y grandes aventuras.</li>
+              </ul>
+            </div>
+            <div class="col-lg-6">
+              <div class="quiz-panel">
+                <i class="bi bi-patch-question display-6" aria-hidden="true">
+                </i>
+                <p class="eyebrow mt-3">DESAFÍO DE LA TRIPULACIÓN</p>
+                <h2>¿Listo para zarpar?</h2>
+                <p>
+                  Pon a prueba tus conocimientos con tres preguntas sobre los
+                  Sombrero de Paja.
+                </p>
+                <button type="button" id="abrirQuiz" class="btn btn-adventure">
+                  Comenzar el quiz
+                  <i class="bi bi-arrow-right" aria-hidden="true"> </i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <div
+        class="modal fade"
+        id="fichaModal"
+        tabindex="-1"
+        aria-labelledby="fichaTitulo"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h2 class="modal-title h3" id="fichaTitulo">Personaje</h2>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="modal"
+                aria-label="Cerrar"
+              ></button>
+            </div>
+            <div class="modal-body">
+              <p class="eyebrow" id="fichaRol"></p>
+              <p id="fichaDescripcion"></p>
+            </div>
+            <div class="modal-footer">
+              <button class="btn btn-adventure" data-bs-dismiss="modal">
+                Seguir explorando
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="modal fade"
+        id="quizModal"
+        tabindex="-1"
+        aria-labelledby="quizTitulo"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-dialog-centered">
+          <div class="modal-content">
+            <div class="modal-header">
+              <h2 class="modal-title h3" id="quizTitulo">Desafío pirata</h2>
+              <button
+                type="button"
+                class="btn-close"
+                data-bs-dismiss="modal"
+                aria-label="Cerrar"
+              ></button>
+            </div>
+            <div class="modal-body">
+              <p class="eyebrow" id="quizProgreso"></p>
+              <p class="fw-bold fs-5" id="quizPregunta"></p>
+              <div class="d-grid gap-2" id="quizOpciones"></div>
+              <div id="quizAlerta" class="mt-3" aria-live="polite"></div>
+              <button
+                class="btn btn-adventure mt-3"
+                type="button"
+                id="quizSiguiente"
+                hidden
+              >
+                Siguiente pregunta
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+{% endblock %}

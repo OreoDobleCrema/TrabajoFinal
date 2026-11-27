@@ -1,0 +1,131 @@
+{% extends "base.html" %}
+{% load static %}
+{% block titulo %}Enlaces de interés{% endblock %}
+{% block descripcion %}Descubre recursos oficiales de One Piece, un video de YouTube y un mapa de la estatua de Luffy en Kumamoto.{% endblock %}
+{% block contenido %}
+<main id="contenido">
+      <header class="page-heading">
+        <div class="container">
+          <p class="eyebrow">MÁS ALLÁ DEL HORIZONTE</p>
+          <h1>Sigue la aventura.</h1>
+          <p class="lead mb-0">
+            Videos, lugares y fuentes oficiales para seguir explorando el
+            universo de One Piece.
+          </p>
+        </div>
+      </header>
+      <section class="section">
+        <div class="container">
+          <div class="row gy-5">
+            <section class="col-lg-6">
+              <p class="eyebrow">01 / EN PANTALLA</p>
+              <h2 class="h2">Una ventana a la aventura</h2>
+              <p>
+                Tráiler de la adaptación de One Piece publicado por Netflix.
+                Puede contener escenas de la historia.
+              </p>
+              <div class="ratio ratio-16x9 embed-box">
+                <iframe
+                  src="https://www.youtube-nocookie.com/embed/Ades3pQbeh8"
+                  title="One Piece: tráiler oficial de Netflix en YouTube"
+                  loading="lazy"
+                  referrerpolicy="strict-origin-when-cross-origin"
+                  allow="
+                    accelerometer;
+                    autoplay;
+                    clipboard-write;
+                    encrypted-media;
+                    gyroscope;
+                    picture-in-picture;
+                    web-share;
+                  "
+                  allowfullscreen
+                >
+                </iframe>
+              </div>
+              <a
+                class="text-button mt-3 d-inline-block"
+                href="https://www.youtube.com/watch?v=Ades3pQbeh8"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Ver directamente en YouTube
+                <i class="bi bi-box-arrow-up-right" aria-hidden="true"> </i>
+              </a>
+            </section>
+            <section class="col-lg-6">
+              <p class="eyebrow">02 / UN LUGAR EN EL MAPA</p>
+              <h2 class="h2">Luffy en Kumamoto, Japón</h2>
+              <p>
+                Explora en el mapa la ubicación de la estatua de Luffy, un punto
+                de interés para los fans.
+              </p>
+              <div class="ratio ratio-16x9 embed-box">
+                <iframe
+                  src="https://maps.google.com/maps?q=Luffy%20Statue%20Kumamoto%20Japan&amp;output=embed"
+                  title="Mapa de la estatua de Luffy en Kumamoto, Japón"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                  allowfullscreen
+                >
+                </iframe>
+              </div>
+              <a
+                class="text-button mt-3 d-inline-block"
+                href="https://www.google.com/maps/search/?api=1&amp;query=Luffy+Statue+Kumamoto+Japan"
+                target="_blank"
+                rel="noopener noreferrer"
+                >Abrir en Google Maps
+                <i class="bi bi-box-arrow-up-right" aria-hidden="true"> </i>
+              </a>
+            </section>
+          </div>
+          <p class="small muted mt-4">
+            Los contenidos integrados requieren conexión a internet y están
+            sujetos a las políticas de sus proveedores. Si no cargan, utiliza
+            los enlaces directos.
+          </p>
+          <div class="resource-panel mt-5">
+            <p class="eyebrow">FUENTES DE CONFIANZA</p>
+            <h2>Enlaces de interés</h2>
+            <ul class="resource-list">
+              <li>
+                <a
+                  href="https://one-piece.com/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >One Piece oficial
+                  <i class="bi bi-arrow-up-right" aria-hidden="true"> </i>
+                </a>
+                <p>Información de la obra, personajes y publicaciones.</p>
+              </li>
+              <li>
+                <a
+                  href="https://www.toei-animation-usa.com/one-piece.html"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Toei Animation
+                  <i class="bi bi-arrow-up-right" aria-hidden="true"> </i>
+                </a>
+                <p>
+                  Información sobre la adaptación animada y sus producciones.
+                </p>
+              </li>
+              <li>
+                <a
+                  href="https://mangaplus.shueisha.co.jp/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >MANGA Plus de Shueisha
+                  <i class="bi bi-arrow-up-right" aria-hidden="true"> </i>
+                </a>
+                <p>
+                  Consulta el catálogo y la disponibilidad de lectura en tu
+                  idioma y región.
+                </p>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+{% endblock %}

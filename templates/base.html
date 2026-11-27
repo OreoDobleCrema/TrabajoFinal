@@ -1,0 +1,164 @@
+{% load static %}
+<!doctype html>
+<html lang="es" data-bs-theme="light">
+  <head>
+    <!-- Metadatos para buscadores, vista móvil y vistas previas en redes. -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{% block titulo %}Administración{% endblock %} | Rumbo al Grand Line</title>
+    <meta
+      name="description"
+      content="{% block descripcion %}Administración de la bitácora de One Piece.{% endblock %}"
+    />
+    <meta
+      name="keywords"
+      content="One Piece, Luffy, Sombrero de Paja, anime, manga, Grand Line"
+    />
+    <meta name="author" content="Oriol José" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#172e40" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="application-name" content="Rumbo al Grand Line" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_ES" />
+    
+    
+    
+    <meta property="og:site_name" content="Rumbo al Grand Line" />
+    <meta name="twitter:card" content="summary_large_image" />
+    
+    
+    
+    <link rel="icon" type="image/svg+xml" href="{% static 'img/logo.svg' %}" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="{% static 'vendor/bootstrap.min.css' %}" />
+    <link rel="stylesheet" href="{% static 'vendor/bootstrap-icons.css' %}" />
+    <link rel="stylesheet" href="{% static 'css/estilos.css' %}" />
+    <!-- Bootstrap se carga antes de nuestro archivo JavaScript. -->
+    <script defer src="{% static 'vendor/bootstrap.bundle.min.js' %}"></script>
+    <script defer src="{% static 'js/script.js' %}"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <!-- Barra de navegación Bootstrap, compartida por todas las páginas. -->
+    <header class="site-header">
+      <nav
+        class="navbar navbar-expand-lg container"
+        aria-label="Navegación principal"
+      >
+        <a class="navbar-brand brand" href="{% url 'index' %}">
+          <img
+            src="{% static 'img/logo.svg' %}"
+            width="43"
+            height="43"
+            alt="Sombrero de paja, logo del sitio"
+          />
+          <span
+            >RUMBO AL<br />
+            <strong>GRAND LINE</strong>
+          </span>
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#menu"
+          aria-controls="menu"
+          aria-expanded="false"
+          aria-label="Abrir menú"
+        >
+          <span class="navbar-toggler-icon"> </span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+            {% include "menu.html" %}
+          </ul>
+          <button
+            type="button"
+            class="theme-toggle ms-lg-4"
+            id="tema"
+            aria-label="Activar modo oscuro"
+            aria-pressed="false"
+          >
+            <i class="bi bi-moon-stars" aria-hidden="true"> </i>
+            <span>Modo oscuro</span>
+          </button>
+        </div>
+      </nav>
+    </header>
+    <!-- Contenido principal de esta página. -->
+    {% block contenido %}{% endblock %}
+    <footer class="site-footer">
+      <div class="container">
+        <div class="row gy-4 align-items-center">
+          <div class="col-md-6">
+            <a class="footer-brand" href="{% url 'index' %}">RUMBO AL GRAND LINE</a>
+            <p class="small mt-2 mb-0">
+              Un mar de historias. Una tripulación de sueños.
+            </p>
+          </div>
+          <div class="col-md-6 text-md-end">
+            <div class="socials mb-3" aria-label="Redes y proyecto">
+              <a
+                href="https://www.youtube.com/@onepieceofficial"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="YouTube oficial (nueva pestaña)"
+              >
+                <i class="bi bi-youtube" aria-hidden="true"> </i>
+              </a>
+              <a
+                href="https://www.instagram.com/onepiece_staff/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram oficial (nueva pestaña)"
+              >
+                <i class="bi bi-instagram" aria-hidden="true"> </i>
+              </a>
+              <a
+                href="https://x.com/Eiichiro_Staff"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="X oficial (nueva pestaña)"
+              >
+                <i class="bi bi-twitter-x" aria-hidden="true"> </i>
+              </a>
+            <a href="https://github.com/OreoDobleCrema/TrabajoFinal" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi bi-github" aria-hidden="true"></i></a>
+<a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+<a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+</div>
+            <a href="{% url 'privacidad' %}">Políticas de privacidad</a>
+            <span class="mx-2">·</span>
+            <a href="{% url 'contacto' %}">Contacto</a>
+          </div>
+        </div>
+        <hr />
+        <p class="small mb-0">
+          © <span class="year">2026</span> Oriol José · Proyecto académico de
+          fans, sin afiliación oficial. One Piece pertenece a Eiichiro Oda /
+          Shueisha / Toei Animation. Imágenes:
+          <a
+            href="https://www.toei-animation-usa.com/one-piece.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Toei Animation</a
+          >.
+        </p>
+      </div>
+    </footer>
+    <button
+      type="button"
+      id="subir"
+      class="back-top"
+      aria-label="Volver arriba"
+      hidden
+    >
+      <i class="bi bi-arrow-up" aria-hidden="true"> </i>
+    </button>
+  </body>
+</html>
