@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+*.sqlite3
+*.sqlite3-*
+buzon_demo/
+media/
+staticfiles/
+.DS_Store
+.vscode/
+.idea/
